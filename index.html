@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de Integrales Directas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="contenedor">
+
+    <h1>Calculadora de Integrales Directas</h1>
+
+    <p>Ingrese una función:</p>
+
+    <input
+        type="text"
+        id="funcion"
+        placeholder="Ejemplo: x^2"
+    >
+
+    <div class="botones">
+        <button onclick="integrar()">Integrar</button>
+        <button onclick="limpiar()">Limpiar</button>
+    </div>
+
+    <h2>Resultado</h2>
+
+    <div id="resultado" class="resultado">
+        Esperando función...
+    </div>
+
+    <h2>Ejemplos válidos</h2>
+
+    <ul>
+        <li>x</li>
+        <li>x^2</li>
+        <li>x^3</li>
+        <li>sin(x)</li>
+        <li>cos(x)</li>
+        <li>e^x</li>
+        <li>1/x</li>
+        <li>5</li>
+    </ul>
+
+    <hr>
+
+    <p><strong>Autor:</strong> Leonel Oliva</p>
+
+    <p id="fecha"></p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
